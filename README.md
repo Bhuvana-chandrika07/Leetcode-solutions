@@ -118,6 +118,7 @@ Consistent practice is more important than the number of problems solved
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Bhuvana-chandrika07/https-github.com-Bhuvana-chandrika07-Leetcode-solutions/tree/master/0049-group-anagrams) |
+| [0148-sort-list](https://github.com/Bhuvana-chandrika07/https-github.com-Bhuvana-chandrika07-Leetcode-solutions/tree/master/0148-sort-list) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Bhuvana-chandrika07/https-github.com-Bhuvana-chandrika07-Leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0833-find-and-replace-in-string](https://github.com/Bhuvana-chandrika07/https-github.com-Bhuvana-chandrika07-Leetcode-solutions/tree/master/0833-find-and-replace-in-string) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/Bhuvana-chandrika07/https-github.com-Bhuvana-chandrika07-Leetcode-solutions/tree/master/0857-minimum-cost-to-hire-k-workers) |
@@ -255,6 +256,7 @@ Consistent practice is more important than the number of problems solved
 ## Two Pointers
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/Bhuvana-chandrika07/https-github.com-Bhuvana-chandrika07-Leetcode-solutions/tree/master/0148-sort-list) |
 | [0870-advantage-shuffle](https://github.com/Bhuvana-chandrika07/https-github.com-Bhuvana-chandrika07-Leetcode-solutions/tree/master/0870-advantage-shuffle) |
 | [1048-longest-string-chain](https://github.com/Bhuvana-chandrika07/https-github.com-Bhuvana-chandrika07-Leetcode-solutions/tree/master/1048-longest-string-chain) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Bhuvana-chandrika07/https-github.com-Bhuvana-chandrika07-Leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -379,6 +381,7 @@ Consistent practice is more important than the number of problems solved
 ## Linked List
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/Bhuvana-chandrika07/https-github.com-Bhuvana-chandrika07-Leetcode-solutions/tree/master/0148-sort-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Bhuvana-chandrika07/https-github.com-Bhuvana-chandrika07-Leetcode-solutions/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Matrix
 |  |
@@ -496,6 +499,7 @@ Consistent practice is more important than the number of problems solved
 ## Divide and Conquer
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/Bhuvana-chandrika07/https-github.com-Bhuvana-chandrika07-Leetcode-solutions/tree/master/0148-sort-list) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Bhuvana-chandrika07/https-github.com-Bhuvana-chandrika07-Leetcode-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Tree
 |  |
@@ -538,4 +542,8 @@ Consistent practice is more important than the number of problems solved
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Bhuvana-chandrika07/https-github.com-Bhuvana-chandrika07-Leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/Bhuvana-chandrika07/https-github.com-Bhuvana-chandrika07-Leetcode-solutions/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
